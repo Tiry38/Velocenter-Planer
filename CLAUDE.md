@@ -12,6 +12,7 @@ Web-App für **Velocenter Hessert** (Fahrradgeschäft, Wörth am Rhein). Ersetzt
 
 ## 2. Kommunikation mit Tiry
 
+- **Vor jeder Aufgabe auch den Skill `god-skill-reminder` laden** (`.claude/skills/god-skill-reminder/SKILL.md`, neben `werkzeug-scout`): erst Memory lesen, Korrekturen/Regeln von Tiry sofort als Notiz speichern, eigene Fehler als feedback-Notiz, am Ende Selbst-Check. Automatik in `.claude/settings.json`: Hooks `gedaechtnis-start.sh` (startup/resume/clear/compact), `gedaechtnis-korrektur.sh` (erkennt Korrekturen), `gedaechtnis-verdichten.sh` (PreCompact) – blockieren nie, ohne Netz.
 - Immer **„Tiry“**, Deutsch, direkt, ehrlich, **keine Floskeln/Entschuldigungen**, kurze Absätze, **Fettdruck für Kernbotschaften**.
 - **Nie „aus“ nötig (Tiry 17.11.2026, gilt überall):** fertige, getestete Arbeit liefert Claude sofort selbst aus (Planer direkt `main`, KI-Zentrale mit `[sofort]`).
 - **Hyperspeed bei hoher Qualität.** Er unterbricht oft mit neuen Wünschen → kleine Schritte, schnell ausliefern.
