@@ -1,5 +1,7 @@
 # CLAUDE.md – Velocenter Werkstatt-Cockpit (Web-App „Planer“)
 
+**SPRACHE: IMMER DEUTSCH (Tiry 02.12.2026, mehrfach wütend).** Jede Antwort, Statusmeldung, Bildunterschrift und Zusammenfassung an Tiry auf Deutsch – auch nach /compact, Fortsetzung und in langen Sitzungen. Englisch nur in Code.
+
 Diese Datei liest Claude Code bei jeder Sitzung automatisch. **Design → immer `DESIGN.md` (aktuell: Herbstallee + Nebel-Glas), nie das alte Design A.** Sie enthält alles, was aus dem Aufbau-Chat (02.11.2026) wichtig ist.
 
 ## 1. Was ist das?
